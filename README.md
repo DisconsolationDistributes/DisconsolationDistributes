@@ -1,5 +1,15 @@
 <img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/f281da58-eb7b-4b7f-b53b-78ddd53eed1f" />
 
+                       ㅤ 
+🪽     . . .⠀⠀꒰ random info ꒱
+
+            ⁺　.⠀ 🌊 ⌒₊˚ ❤︎ ⠀ 
+                    17/05 .⠀
+       ︵  " ** “Tell me something before the memories turn dark.” **  .ᐟ 
+                               
+
+         ♡ / ↻  .ᐟ
+
 
 
 
