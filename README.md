@@ -1,5 +1,5 @@
 
-🪽     . . .⠀⠀꒰ random info ꒱
+🪽     . . .⠀⠀꒰ random stuff ꒱
 
             ⁺　.⠀ 🌊 ⌒₊˚ ❤︎ ⠀ 
                     17/05 .⠀
